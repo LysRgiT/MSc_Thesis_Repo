@@ -2,7 +2,7 @@
 - This project has been designed for the analysis of **ATeam1.03** live imaging data in presynaptic structures.
 
 - Using *Dynamic_Bouton_Tracking_and_Analysis.ijm*, presynaptic structures can be identified and **tracked**.
-    - This ImageJ macro mainly yields in a stack of customized masks for each structure.
+    - This ImageJ macro mainly yields a stack of customized masks for each structure.
     - Instead of using fixed ROIs for all frames, customized ROIs are generated for each structure and time frame and bound in a mask image stack. Therefore, in this project, the term track is used rather than ROI.
 
 - The customized mask stack serves for extracting ATeam1.03 signals from background subtracted hyperstacks obtained from raw data. The extraction is based on the python script *Track_Data_Extractor.py*.
