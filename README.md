@@ -43,15 +43,15 @@
 8. For the **dashboard**: Paste any of the csv files containing ratio signals of the experiment of interest (you will find these files in ...\\Data Repository\\"experiment name"\\Plots_And_NormalizedData) to ...\\CSV_Input. Run "Code\\interactive_dashboard.py" and open the server address shown in the Python console.
 
 # Required folder structure
-project/
-  assets/
-  Code/
-  CSV_Input/
-  Data_Repository/
-    experiment_id/   (e.g. AOA_Boutons)
-      Extracted_Data/
-      Plots_And_NormalizedData/
-      stacks/
-      times/
-  Raw_Data/
-    stacks/
+project/\n
+  assets/\n
+  Code/\n
+  CSV_Input/\n
+  Data_Repository/\n
+    experiment_id/   (e.g. AOA_Boutons)\n
+      Extracted_Data/\n
+      Plots_And_NormalizedData/\n
+      stacks/\n
+      times/\n
+  Raw_Data/\n
+    stacks/\n
