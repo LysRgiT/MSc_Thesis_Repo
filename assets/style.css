@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans&display=swap');
+
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: midnightblue;
+    border: 2px solid midnightblue;
+    border-radius: 4px;
+}
+
+.rc-slider-rail {
+  background-color: rgba(25, 25, 112, 0.1);
+}
+
+.rc-slider-track {
+  background-color: rgba(25, 25, 112, 1.0);
+}
+.rc-slider-dot-active {
+  border-color: midnightblue !important;
+  background-color: midnightblue;
+}
+
+.rc-slider-handle {
+  border: 2px solid rgba(25, 25, 112, 1.0);
+  background-color: rgba(25, 25, 112, 1.0);
+}
+
+
+.rc-slider-handle:hover, .rc-slider-handle:focus {
+  border-color: rgba(25, 25, 112, 1.0);
+  box-shadow: 0 0 5px orangered;
+}
+
+.rc-slider-tooltip-inner {
+  background-color: transparent;
+  color: midnightblue;
+  border: midnightblue;
+}
+
+.rc-slider-mark-text {
+  font-family: 'IBM Plex Sans', sans-serif;
+  color: midnightblue;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+/* Custom scrollbar for Webkit browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(25, 25, 112, 0.1); /* light background for contrast */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: midnightblue;
+  border-radius: 6px;
+  border: 2px solid white; /* optional: adds contrast */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: orangered;
+}
