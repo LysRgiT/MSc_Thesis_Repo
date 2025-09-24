@@ -44,14 +44,14 @@
 
 # Required folder structure
 project/
-├─ assets/
-├─ Code/
-├─ CSV_Input/
-├─ Data_Repository/
-│ └─ experiment_id/ # e.g. AOA_Boutons
-│ ├─ Extracted_Data/
-│ ├─ Plots_And_NormalizedData/
-│ ├─ stacks/
-│ └─ times/
-└─ Raw_Data/
-└─ stacks/
+  assets/
+  Code/
+  CSV_Input/
+  Data_Repository/
+    experiment_id/   (e.g. AOA_Boutons)
+      Extracted_Data/
+      Plots_And_NormalizedData/
+      stacks/
+      times/
+  Raw_Data/
+    stacks/
