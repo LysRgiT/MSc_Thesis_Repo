@@ -24,7 +24,7 @@
 ## Identification and tracking of presynaptic boutons
 1. Paste czi-files of interest into "...\\Raw_Data\\stacks". Per experiment, you need a czi file for the raw data as well as a czi file for the mRuby-based presynaptic marker image.
 
-2. Run *Dynamic_Bouton_Tracking_and_Analysis.ijm* and follow the instructions. Do not close windwows yourself before running the macro has finished!
+2. Run *Dynamic_Bouton_Tracking_and_Analysis.ijm* and follow the instructions. 
 
 3. Results will appear in "Raw_Data/Stacks".
 
@@ -34,8 +34,8 @@
 5.  Store the output in the Extracted_Data folder of ...\\Data Repository\\"experiment name"\\Extracted_Data. 
 
 6. Paste all result csv files from the extracted data into ...\\CSV_Input.
-    A) If you analyse an experiment for the first time, enter the corresponding timepoints for treatments and stimulations. In this case, you can process one experiment at once.
-    B) If you run the analysis again, there is no need for entering treatment time points,
+    A) If you analyse an experiment for the first time, assign the corresponding timepoints for treatments and stimulations. In this case, you can process one experiment at once.
+    B) If you run the analysis again, there is no need for assigning treatment time points,
         as long as ...\\Data Repository\\"experiment name"\\Plots_And_NormalizedData contains the treatment table csv. In this case, you can batch process multiple experiments of the same type (e.g. AOA experiments in boutons).
 
 7. Results of this analysis are saved in ...\\Data Repository\\"experiment name"\\Plots_And_NormalizedData. Be aware that pre-existing plots etc. will be overwritten.
