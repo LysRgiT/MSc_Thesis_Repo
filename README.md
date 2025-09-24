@@ -11,7 +11,8 @@
 
 - A more detailed summary and deep dive into each dataset can be realized with the dash app *interactive_dashboard.py*.
 
-![track_116 0](https://github.com/user-attachments/assets/301edb52-6179-4b2e-b3c3-8423a99af272)![track_5 0](https://github.com/user-attachments/assets/b4e5452f-dd38-4f48-b7f9-9a2767c8a43c)
+![track_118 0](https://github.com/user-attachments/assets/632d891e-c8bc-48b2-ad87-6062f35550a3) ![track_14 0](https://github.com/user-attachments/assets/70324ff2-8313-4d44-8a15-5bae474a5afb)
+
 
 
 
